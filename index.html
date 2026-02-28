@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VisionEase — Protect Your Eyes in a Screen-Driven World</title>
+  <meta name="description"
+    content="VisionEase raises awareness about digital eye strain and demonstrates practical solutions like blue light lenses, dark modes, and the 20-20-20 rule." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Aesthetic Blurry Backgrounds -->
+  <div class="aesthetic-bg" aria-hidden="true">
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+    <div class="glow-orb orb-4"></div>
+  </div>
+
+
+  <!-- ==================== NAVIGATION ==================== -->
+  <nav class="nav" id="navigation">
+    <a href="index.html" class="nav-logo">Vision<span>Ease</span></a>
+    <ul class="nav-links">
+      <li><a href="#problem">The Problem</a></li>
+      <li><a href="#products">Solutions</a></li>
+      <li><a href="products.html" class="nav-highlight">Shop All ✦</a></li>
+      <li><a href="#mode">Light vs Dark</a></li>
+      <li><a href="#timer">20-20-20</a></li>
+      <li><a href="#tips">Tips</a></li>
+    </ul>
+
+    <!-- Theme Toggle (Uiverse.io by JustCode14) -->
+    <label class="switch" id="theme-toggle" aria-label="Toggle light and dark theme">
+      <input checked="true" id="checkbox" type="checkbox" />
+      <span class="slider">
+        <div class="star star_1"></div>
+        <div class="star star_2"></div>
+        <div class="star star_3"></div>
+        <svg viewBox="0 0 16 16" class="cloud_1 cloud">
+          <path transform="matrix(.77976 0 0 .78395-299.99-418.63)" fill="#fff"
+            d="m391.84 540.91c-.421-.329-.949-.524-1.523-.524-1.351 0-2.451 1.084-2.485 2.435-1.395.526-2.388 1.88-2.388 3.466 0 1.874 1.385 3.423 3.182 3.667v.034h12.73v-.006c1.775-.104 3.182-1.584 3.182-3.395 0-1.747-1.309-3.186-2.994-3.379.007-.106.011-.214.011-.322 0-2.707-2.271-4.901-5.072-4.901-2.073 0-3.856 1.202-4.643 2.925" />
+        </svg>
+      </span>
+    </label>
+  </nav>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-badge">✦ Digital Eye Care</div>
+      <h1>VisionEase</h1>
+      <p>
+        Your eyes deserve better. In a world glued to screens, VisionEase helps you
+        understand digital eye strain and discover gentle, beautiful solutions to
+        protect your most precious sense.
+      </p>
+      <a href="#products" class="hero-cta">Explore Solutions ↓</a>
+
+      <div class="hero-image">
+        <img src="images/hero-glasses.png"
+          alt="Stylish blue light blocking glasses with a soft purple-blue glow aura" />
+      </div>
+    </div>
+
+    <div class="scroll-indicator">Scroll</div>
+  </section>
+
+  <!-- ==================== SPECTACLES SCROLL REVEAL ==================== -->
+  <section class="scroll-reveal" id="scroll-reveal">
+    <!-- Parallax background layer -->
+    <div class="scroll-reveal__bg"></div>
+
+    <!-- Sticky container that pins while scrolling -->
+    <div class="scroll-reveal__sticky">
+      <!-- The spectacles image that animates in -->
+      <div class="scroll-reveal__glasses">
+        <img src="images/blue-light-glasses.png" alt="Blue light glasses revealing as you scroll" />
+      </div>
+
+      <!-- Left arm of spectacles (decorative CSS) -->
+      <div class="scroll-reveal__arm scroll-reveal__arm--left"></div>
+      <!-- Right arm of spectacles (decorative CSS) -->
+      <div class="scroll-reveal__arm scroll-reveal__arm--right"></div>
+
+      <!-- Text overlay that fades in -->
+      <div class="scroll-reveal__text">
+        <span class="scroll-reveal__tag">✦ Scroll to Reveal</span>
+        <h2>See the World<br />Through Clarity</h2>
+        <p>Our lenses filter the harsh blue light, so your eyes can finally breathe. Scroll down to discover the
+          difference.</p>
+      </div>
+
+      <!-- Glow orbs -->
+      <div class="scroll-reveal__orb scroll-reveal__orb--1"></div>
+      <div class="scroll-reveal__orb scroll-reveal__orb--2"></div>
+      <div class="scroll-reveal__orb scroll-reveal__orb--3"></div>
+
+      <!-- Floating particles -->
+      <div class="scroll-reveal__particle scroll-reveal__particle--1"></div>
+      <div class="scroll-reveal__particle scroll-reveal__particle--2"></div>
+      <div class="scroll-reveal__particle scroll-reveal__particle--3"></div>
+      <div class="scroll-reveal__particle scroll-reveal__particle--4"></div>
+      <div class="scroll-reveal__particle scroll-reveal__particle--5"></div>
+      <div class="scroll-reveal__particle scroll-reveal__particle--6"></div>
+    </div>
+  </section>
+
+  <!-- ==================== PROBLEM SECTION ==================== -->
+  <section class="problem-section" id="problem">
+    <div class="section-heading">
+      <div class="tag">The Problem</div>
+      <h2>Your Eyes Are Overworked.</h2>
+      <p>
+        The average person spends over 7 hours a day staring at screens.
+        Here's what that's doing to your eyes — and your body.
+      </p>
+    </div>
+
+    <div class="problem-grid">
+      <!-- Card 1 -->
+      <div class="problem-card">
+        <div class="problem-icon">👁️</div>
+        <h3>Digital Eye Strain</h3>
+        <p>
+          Prolonged screen time forces your eyes to work harder, causing blurred vision,
+          dryness, and difficulty focusing. Over 65% of people experience symptoms of
+          digital eye strain daily.
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="problem-card">
+        <div class="problem-icon">🤕</div>
+        <h3>Chronic Headaches</h3>
+        <p>
+          Blue light and constant screen glare trigger tension headaches and migraines.
+          Screen-related headaches are now one of the most common complaints in
+          modern workplaces.
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="problem-card">
+        <div class="problem-icon">🌙</div>
+        <h3>Sleep Disruption</h3>
+        <p>
+          Blue light suppresses melatonin production, making it harder to fall asleep.
+          Evening screen use is linked to insomnia, restless nights, and long-term
+          sleep quality decline.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ==================== STATS SECTION ==================== -->
+  <section class="stats-section" id="stats">
+    <div class="stats-bar">
+      <div class="stat-item">
+        <div class="stat-number">7.5h</div>
+        <div class="stat-label">Daily Screen Time</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">65%</div>
+        <div class="stat-label">Experience Eye Strain</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">90%</div>
+        <div class="stat-label">Use Screens Before Bed</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">2x</div>
+        <div class="stat-label">Headache Risk Increase</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PRODUCT SHOWCASE ==================== -->
+  <section class="product-section" id="products">
+    <div class="section-heading">
+      <div class="tag">Our Solutions</div>
+      <h2>Gentle Protection, Beautiful Design.</h2>
+      <p>
+        Modern eye-care products that blend seamlessly into your lifestyle.
+        Look good, feel great, see better.
+      </p>
+    </div>
+
+    <div class="product-grid">
+      <!-- Product 1 -->
+      <div class="product-card">
+
+        <div class="heart-container" title="Like">
+            <input type="checkbox" class="checkbox">
+            <div class="svg-container">
+                <svg viewBox="0 0 24 24" class="svg-outline" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M17.5,1.917a6.4,6.4,0,0,0-5.5,3.3,6.4,6.4,0,0,0-5.5-3.3A6.8,6.8,0,0,0,0,8.967c0,4.547,4.786,9.513,8.8,12.88a4.974,4.974,0,0,0,6.4,0C19.214,18.48,24,13.514,24,8.967A6.8,6.8,0,0,0,17.5,1.917Zm-3.585,18.4a2.973,2.973,0,0,1-3.83,0C4.947,16.006,2,11.87,2,8.967a4.8,4.8,0,0,1,4.5-5.05A4.8,4.8,0,0,1,11,8.967a1,1,0,0,0,2,0,4.8,4.8,0,0,1,4.5-5.05A4.8,4.8,0,0,1,22,8.967C22,11.87,19.053,16.006,13.915,20.313Z">
+                    </path>
+                </svg>
+                <svg viewBox="0 0 24 24" class="svg-filled" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M17.5,1.917a6.4,6.4,0,0,0-5.5,3.3,6.4,6.4,0,0,0-5.5-3.3A6.8,6.8,0,0,0,0,8.967c0,4.547,4.786,9.513,8.8,12.88a4.974,4.974,0,0,0,6.4,0C19.214,18.48,24,13.514,24,8.967A6.8,6.8,0,0,0,17.5,1.917Z">
+                    </path>
+                </svg>
+                <svg class="svg-celebrate" width="100" height="100" xmlns="http://www.w3.org/2000/svg">
+                    <polygon points="10,10 20,20"></polygon>
+                    <polygon points="10,50 20,50"></polygon>
+                    <polygon points="20,80 30,70"></polygon>
+                    <polygon points="90,10 80,20"></polygon>
+                    <polygon points="90,50 80,50"></polygon>
+                    <polygon points="80,80 70,70"></polygon>
+                </svg>
+            </div>
+        </div>
+
+        <div class="product-image-wrap">
+          <img src="images/blue-light-glasses.png"
+            alt="Blue light blocking glasses with sleek modern frame and purple-tinted lenses" />
+        </div>
+        <div class="product-info">
+          <h3>Blue Light Glasses</h3>
+          <p>
+            Stylish frames with advanced blue light filtering lenses. Reduce eye fatigue
+            and protect your sleep cycle — without sacrificing your look.
+          </p>
+          <span class="product-tag">Blue Light Filter</span>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card">
+
+        <div class="heart-container" title="Like">
+            <input type="checkbox" class="checkbox">
+            <div class="svg-container">
+                <svg viewBox="0 0 24 24" class="svg-outline" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M17.5,1.917a6.4,6.4,0,0,0-5.5,3.3,6.4,6.4,0,0,0-5.5-3.3A6.8,6.8,0,0,0,0,8.967c0,4.547,4.786,9.513,8.8,12.88a4.974,4.974,0,0,0,6.4,0C19.214,18.48,24,13.514,24,8.967A6.8,6.8,0,0,0,17.5,1.917Zm-3.585,18.4a2.973,2.973,0,0,1-3.83,0C4.947,16.006,2,11.87,2,8.967a4.8,4.8,0,0,1,4.5-5.05A4.8,4.8,0,0,1,11,8.967a1,1,0,0,0,2,0,4.8,4.8,0,0,1,4.5-5.05A4.8,4.8,0,0,1,22,8.967C22,11.87,19.053,16.006,13.915,20.313Z">
+                    </path>
+                </svg>
+                <svg viewBox="0 0 24 24" class="svg-filled" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M17.5,1.917a6.4,6.4,0,0,0-5.5,3.3,6.4,6.4,0,0,0-5.5-3.3A6.8,6.8,0,0,0,0,8.967c0,4.547,4.786,9.513,8.8,12.88a4.974,4.974,0,0,0,6.4,0C19.214,18.48,24,13.514,24,8.967A6.8,6.8,0,0,0,17.5,1.917Z">
+                    </path>
+                </svg>
+                <svg class="svg-celebrate" width="100" height="100" xmlns="http://www.w3.org/2000/svg">
+                    <polygon points="10,10 20,20"></polygon>
+                    <polygon points="10,50 20,50"></polygon>
+                    <polygon points="20,80 30,70"></polygon>
+                    <polygon points="90,10 80,20"></polygon>
+                    <polygon points="90,50 80,50"></polygon>
+                    <polygon points="80,80 70,70"></polygon>
+                </svg>
+            </div>
+        </div>
+
+        <div class="product-image-wrap">
+          <img src="images/anti-glare-lens.png"
+            alt="Premium anti-glare lens with blue-purple anti-reflective coating" />
+        </div>
+        <div class="product-info">
+          <h3>Anti-Glare Lenses</h3>
+          <p>
+            Multi-coated lenses that eliminate harsh reflections and reduce screen glare.
+            Crystal-clear vision with premium anti-reflective technology.
+          </p>
+          <span class="product-tag">Anti-Reflective</span>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card">
+
+        <div class="heart-container" title="Like">
+            <input type="checkbox" class="checkbox">
+            <div class="svg-container">
+                <svg viewBox="0 0 24 24" class="svg-outline" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M17.5,1.917a6.4,6.4,0,0,0-5.5,3.3,6.4,6.4,0,0,0-5.5-3.3A6.8,6.8,0,0,0,0,8.967c0,4.547,4.786,9.513,8.8,12.88a4.974,4.974,0,0,0,6.4,0C19.214,18.48,24,13.514,24,8.967A6.8,6.8,0,0,0,17.5,1.917Zm-3.585,18.4a2.973,2.973,0,0,1-3.83,0C4.947,16.006,2,11.87,2,8.967a4.8,4.8,0,0,1,4.5-5.05A4.8,4.8,0,0,1,11,8.967a1,1,0,0,0,2,0,4.8,4.8,0,0,1,4.5-5.05A4.8,4.8,0,0,1,22,8.967C22,11.87,19.053,16.006,13.915,20.313Z">
+                    </path>
+                </svg>
+                <svg viewBox="0 0 24 24" class="svg-filled" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M17.5,1.917a6.4,6.4,0,0,0-5.5,3.3,6.4,6.4,0,0,0-5.5-3.3A6.8,6.8,0,0,0,0,8.967c0,4.547,4.786,9.513,8.8,12.88a4.974,4.974,0,0,0,6.4,0C19.214,18.48,24,13.514,24,8.967A6.8,6.8,0,0,0,17.5,1.917Z">
+                    </path>
+                </svg>
+                <svg class="svg-celebrate" width="100" height="100" xmlns="http://www.w3.org/2000/svg">
+                    <polygon points="10,10 20,20"></polygon>
+                    <polygon points="10,50 20,50"></polygon>
+                    <polygon points="20,80 30,70"></polygon>
+                    <polygon points="90,10 80,20"></polygon>
+                    <polygon points="90,50 80,50"></polygon>
+                    <polygon points="80,80 70,70"></polygon>
+                </svg>
+            </div>
+        </div>
+
+        <div class="product-image-wrap">
+          <img src="images/monitor-light-bar.png"
+            alt="Sleek monitor light bar mounted on a monitor illuminating a dark desk setup" />
+        </div>
+        <div class="product-info">
+          <h3>Monitor Light Bar</h3>
+          <p>
+            Ambient desk lighting that reduces the contrast between your screen and
+            surroundings. Creates the perfect ergonomic lighting environment.
+          </p>
+          <span class="product-tag">Ambient Lighting</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Link to full products page -->
+    <div class="products-cta-wrap">
+      <a href="products.html" class="cta-btn">View All Products →</a>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ==================== LIGHT VS DARK MODE ==================== -->
+  <section class="mode-section" id="mode">
+    <div class="section-heading">
+      <div class="tag">Light vs Dark</div>
+      <h2>Your Screen, Your Comfort.</h2>
+      <p>
+        A simple switch from harsh light mode to soft dark mode
+        can dramatically reduce eye strain and improve your comfort.
+      </p>
+    </div>
+
+    <div class="mode-comparison">
+      <!-- Light / Harsh -->
+      <div class="mode-card">
+        <span class="mode-label harsh">⚠ Harsh</span>
+        <img src="images/bright-screen.png"
+          alt="Person experiencing eye strain from harsh bright computer screen in dark room" />
+        <div class="mode-card-body">
+          <h3>Bright Mode Fatigue</h3>
+          <p>
+            Blinding white interfaces in dim environments strain your eyes, cause headaches,
+            and suppress your natural sleep hormone melatonin. Your pupils are constantly
+            over-contracting.
+          </p>
+        </div>
+      </div>
+
+      <!-- Dark / Soothing -->
+      <div class="mode-card">
+        <span class="mode-label soothing">✦ Soothing</span>
+        <img src="images/dark-mode-screen.png"
+          alt="Comfortable dark mode screen setup with soft ambient purple-blue lighting" />
+        <div class="mode-card-body">
+          <h3>Dark Mode Comfort</h3>
+          <p>
+            A well-designed dark UI with soft accents reduces eye fatigue, improves contrast
+            perception, and creates a calming workspace. Your eyes focus naturally with
+            less strain.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ==================== SCREEN TIMER / 20-20-20 ==================== -->
+  <section class="timer-section" id="timer">
+    <div class="section-heading">
+      <div class="tag">Screen Timer</div>
+      <h2>Take a Break. Your Eyes Will Thank You.</h2>
+      <p>
+        The 20-20-20 rule is the simplest, most effective way
+        to prevent digital eye strain — and it takes just 20 seconds.
+      </p>
+    </div>
+
+    <div class="timer-container">
+      <!-- Timer Visual -->
+      <div class="timer-visual">
+        <div class="timer-mockup">
+          <div class="timer-display">20:00</div>
+          <div class="timer-label">Minutes Remaining</div>
+        </div>
+      </div>
+
+      <!-- Timer Info -->
+      <div class="timer-info">
+        <h3>The 20-20-20 Rule ✨</h3>
+        <p>
+          Every 20 minutes, look at something 20 feet away for at least 20 seconds.
+          This simple habit relaxes your focusing muscles, reduces strain, and keeps
+          your vision sharp throughout the day.
+        </p>
+
+        <div class="rule-box">
+          <h4>How It Works</h4>
+          <p>Follow these three simple steps to protect your vision:</p>
+          <div class="rule-steps">
+            <div class="rule-step">
+              <div class="step-num">20</div>
+              <div class="step-text">Minutes</div>
+            </div>
+            <div class="rule-step">
+              <div class="step-num">20</div>
+              <div class="step-text">Feet Away</div>
+            </div>
+            <div class="rule-step">
+              <div class="step-num">20</div>
+              <div class="step-text">Seconds</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ==================== TIPS SECTION ==================== -->
+  <section class="tips-section" id="tips">
+    <div class="section-heading">
+      <div class="tag">Eye Care Tips</div>
+      <h2>Small Habits, Big Difference.</h2>
+      <p>
+        Simple daily practices that dramatically improve your
+        eye health and digital comfort.
+      </p>
+    </div>
+
+    <div class="tips-grid">
+      <div class="tip-card">
+        <span class="tip-icon">💧</span>
+        <h3>Blink More</h3>
+        <p>We blink 66% less when using screens. Conscious blinking keeps eyes lubricated and prevents dryness.</p>
+      </div>
+
+      <div class="tip-card">
+        <span class="tip-icon">📐</span>
+        <h3>Optimal Distance</h3>
+        <p>Keep screens 20–26 inches away and slightly below eye level for the most ergonomic viewing angle.</p>
+      </div>
+
+      <div class="tip-card">
+        <span class="tip-icon">🌿</span>
+        <h3>Natural Light</h3>
+        <p>Position your desk near a window. Natural light reduces the need for harsh artificial illumination.</p>
+      </div>
+
+      <div class="tip-card">
+        <span class="tip-icon">🌑</span>
+        <h3>Night Mode</h3>
+        <p>Enable dark mode and reduce blue light emission after sunset to protect your circadian rhythm.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CTA SECTION ==================== -->
+  <section class="cta-section" id="cta">
+    <div class="cta-box">
+      <h2>Ready to Be Kinder to Your Eyes?</h2>
+      <p>
+        Start with one small change today. Whether it's blue light glasses,
+        dark mode, or the 20-20-20 rule — your future self will thank you.
+      </p>
+      <a href="products.html" class="cta-btn">Browse Products →</a>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer" id="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">VisionEase</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="#problem">Problem</a>
+        <a href="products.html">Products</a>
+        <a href="#mode">Light vs Dark</a>
+        <a href="#timer">20-20-20</a>
+        <a href="#tips">Tips</a>
+      </div>
+      <div class="footer-text">Designed for your eyes ♡</div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 VisionEase. Crafted with care. All visuals for awareness purposes only.</p>
+    </div>
+  </footer>
+
+  <!-- Theme persistence (minimal JS) -->
+  <script>
+    const cb = document.getElementById('checkbox');
+    if (localStorage.getItem('theme') === 'light') cb.checked = false;
+    cb.addEventListener('change', () => localStorage.setItem('theme', cb.checked ? 'dark' : 'light'));
+  </script>
+</body>
+
+</html>
